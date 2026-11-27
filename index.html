@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const hero = document.querySelector('.hero'), services = document.getElementById('services'), about = document.getElementById('about');
   if (!main || !header || !hero || !services || !about) return;
   const motion = window.matchMedia('(prefers-reduced-motion: no-preference)');
-  const sections = [hero, services, about];
+  const aboutVideo = document.querySelector('#about .about-video'); if (aboutVideo) { aboutVideo.muted = true; aboutVideo.defaultMuted = true; aboutVideo.playsInline = true; const playAttempt = aboutVideo.play(); if (playAttempt && playAttempt.catch) playAttempt.catch(function () {}); }   const sections = [hero, services, about];
   const anchors = sections.map(function (section) {
     const anchor = document.createElement('div');
     anchor.setAttribute('aria-hidden', 'true');
