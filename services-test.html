@@ -39,7 +39,9 @@ document.addEventListener('DOMContentLoaded', function () {
       [hero, services].forEach(function (section) { section.style.transform = ''; section.style.opacity = ''; section.style.pointerEvents = ''; section.style.removeProperty('--fold-top'); });
       headings.forEach(function (heading) { if (heading) heading.style.opacity = ''; });
       return;
-    } 
+    
+      <!-- Test commit -->
+        
     main.classList.add('fold-ready');
     const headerBottom = header.getBoundingClientRect().bottom;
     const clearance = header.offsetHeight + 12;
