@@ -41,6 +41,15 @@ main > #contact{position:relative;z-index:4}
 @keyframes nc-map-pulse{0%{transform:scale(.7);opacity:.85}100%{transform:scale(2.2);opacity:0}}
 @media(prefers-reduced-motion:reduce){.nc-pulse{animation:none;opacity:.65}}
 </style>
+<style>
+.hero,#services,#service-area,#about{position:relative}
+.hero::after,#services::after,#service-area::after,#about::after{content:"";position:absolute;z-index:5;left:50%;bottom:0;width:min(1120px,calc(100% - 36px));height:2px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,#aeb4b8 14%,#f2f3f4 50%,#aeb4b8 86%,transparent);opacity:.45;pointer-events:none;transition:opacity .5s ease,box-shadow .5s ease}
+.hero.divider-lit::after,#services.divider-lit::after,#service-area.divider-lit::after,#about.divider-lit::after{opacity:1;box-shadow:0 0 14px rgba(200,204,208,.75)}
+@media(prefers-reduced-motion:reduce){.hero::after,#services::after,#service-area::after,#about::after{opacity:.8;transition:none}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){const sections=document.querySelectorAll('.hero,#services,#service-area,#about');if(!('IntersectionObserver'in window)){sections.forEach(function(section){section.classList.add('divider-lit')});return}const observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){entry.target.classList.toggle('divider-lit',entry.isIntersecting)})},{threshold:.15});sections.forEach(function(section){observer.observe(section)})});
+</script>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   const main = document.querySelector('main'), header = document.querySelector('header');
