@@ -7,7 +7,7 @@
   <meta name="description" content="Bright Mechanical's website is being updated. Call or text us for service.">
   <title>Bright Mechanical | Website Update</title>
   <style>
-    :root { color-scheme: dark; --silver: #d9dde0; --muted: #a5abb0; --line: rgba(211,217,221,.22); --white: #f2f3f4; --content: 1120px; }
+    :root { color-scheme: dark; --silver: #d9dde0; --muted: #a5abb0; --line: rgba(211,217,221,.22); }
     * { box-sizing: border-box; }
     html { min-height: 100%; background: #0b0b0c; }
     body { min-height: 100vh; min-height: 100svh; margin: 0; padding: 24px 20px calc(24px + env(safe-area-inset-bottom)); display: grid; place-items: center; color: var(--silver); background: radial-gradient(ellipse at 50% 38%, #222426 0%, #121314 42%, #090a0b 100%); font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
@@ -26,15 +26,6 @@
     .action:hover, .action:focus-visible { color: #101112; background: #f0f1f2; outline: none; }
     .action:focus-visible { box-shadow: 0 0 0 3px rgba(217,221,224,.28); }
     @media (max-width: 420px) { body { padding-inline: 16px; } .actions { display: grid; grid-template-columns: 1fr; } .action { width: 100%; } }
-    /* Copied completed About section styles from services-test.html. */
-    .wrap { width: min(var(--content), calc(100% - 48px)); margin-inline: auto; }
-    .section { position: relative; padding: clamp(54px, 7vw, 88px) 0; }
-    .eyebrow { margin: 0 0 10px; color: #d5d9dc; font-size: .74rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
-    h2 { margin: 0; color: var(--white); font-size: clamp(2rem, 4.5vw, 3.3rem); font-weight: 600; letter-spacing: -.035em; line-height: 1.12; }
-    p { margin: 0 0 16px; }
-    .about-copy { max-width: 900px; color: #d0d3d5; font-size: 1rem; line-height: 1.8; }
-    .about { background: linear-gradient(180deg, rgba(7,9,10,.58), rgba(7,9,10,.90)), url("about-poster.jpg") center/cover no-repeat; }
-    @media (max-width: 760px) { .section { padding: 58px 0; } }
   </style>
 </head>
 <body>
@@ -51,7 +42,6 @@
         <a class="action" href="sms:+17432011231">Text Bright Mechanical</a>
       </div>
     </section>
-    <section class="section about" id="about"><div class="wrap"><p class="eyebrow">ABOUT</p><h2>About Bright Mechanical</h2><p class="about-copy">Bright Mechanical installs and services HVAC and mechanical systems, from full changeouts and new builds to mini-splits, mechanical piping, ductwork and insulation. We also handle small plumbing jobs and odd jobs. The job gets done right the first time: the equipment gets sized for the space it's actually going into, the piping goes in clean and straight, and the system runs the way it should when we walk out the door. No shortcuts, no callbacks, and no leaving you with a problem you have to chase somebody down about. Whatever the job is, big or small, it gets treated like it matters and it gets finished. When you call, you get someone who knows the work and tells you straight what it needs. Do it right and it lasts. That's the whole idea.</p></div></section>
   </main>
 </body>
 </html>
