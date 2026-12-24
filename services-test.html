@@ -21,7 +21,24 @@
 .map-frame svg{display:block;width:100%;max-width:100%;height:auto;min-height:0}
 @media(max-width:420px){.town-label{font-size:clamp(22px,6.1vw,26px);letter-spacing:-.02em;transform-box:fill-box;transform-origin:center;transform:scaleX(.78)}}
 /* One top offset clears the sticky header and the bottom call-bar safe area on phones. */
-@media(min-width:761px){.section{scroll-margin-top:84px}html{scroll-padding-top:0}}
+@media(min-width:761px){.section{scroll-margin-top:84px}html{scroll-padding-top:0}}/* Phone header: keep the logo and copy within the viewport. */
+@media(max-width:600px){.site-header{box-sizing:border-box;width:100%;justify-content:flex-start;gap:10px;padding:8px 12px}.site-header .brand-logo{width:44px;height:44px;flex:0 0 44px}.site-header .brand-copy{flex:1 1 0;min-width:0;gap:1px}.site-header .brand-name{font-size:clamp(.75rem,3.8vw,.9rem);letter-spacing:.055em;line-height:1.1;overflow-wrap:anywhere}.site-header .brand-tagline{font-size:clamp(.53rem,2.2vw,.61rem);letter-spacing:.035em;line-height:1.15;overflow-wrap:anywhere}}
+@media(max-width:760px){.section{scroll-margin-top:calc(132px + env(safe-area-inset-top) + env(safe-area-inset-bottom))}}
+/* Restore visible pulse motion on service-area town markers. */
+@keyframes town-dot-pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.55}}
+.town-dot{animation:town-dot-pulse 1.7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+/* Restore the About photo using the repository's existing poster. */
+.about{background:linear-gradient(180deg,rgba(7,9,10,.58),rgba(7,9,10,.90)),url("about-poster.jpg") center/cover no-repeat}
+/* Reorder only main children; preserve the existing divider elements and styling. */
+main{display:flex;flex-direction:column}
+main>:nth-child(1){order:5}
+main>:nth-child(2){order:4}
+main>:nth-child(3){order:3}
+main>:nth-child(4){order:2}
+main>:nth-child(5){order:1}
+main>:nth-child(6){order:6}
+main>:nth-child(7){order:7}
+
 @media(max-width:760px){.section{scroll-margin-top:calc(132px + env(safe-area-inset-top) + env(safe-area-inset-bottom))}html{scroll-padding-top:0}}
 /* A circular, softly lit badge makes the dark logo edge intentional on the header. */
 .site-header .brand-logo{overflow:hidden;border:1px solid rgba(200,204,208,.32);border-radius:50%;background:radial-gradient(circle,rgba(200,204,208,.13) 0,rgba(200,204,208,.05) 62%,transparent 76%);box-shadow:0 0 12px rgba(200,204,208,.14)}
